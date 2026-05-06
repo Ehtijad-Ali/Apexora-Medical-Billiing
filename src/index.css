@@ -1,0 +1,142 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --color-primary: #C8102E;
+  --color-secondary: #0d1b3e;
+  --color-accent: #14B8A6;
+  --color-surface: #F8FAFC;
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-surface;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full border-2 border-surface transition-colors;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted/40;
+  }
+
+  body {
+    @apply bg-white text-secondary antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-secondary;
+  }
+}
+
+@layer utilities {
+  /* ── Typography scale ─────────────────────────────────── */
+  .section-eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.18em] text-primary;
+  }
+  .section-title {
+    @apply text-3xl lg:text-5xl font-bold text-secondary leading-tight;
+  }
+  .section-subtitle {
+    @apply text-lg text-muted leading-relaxed;
+  }
+  .card-title {
+    @apply text-lg font-bold text-secondary;
+  }
+  .card-body {
+    @apply text-sm text-muted leading-relaxed;
+  }
+
+  /* ── Glassmorphism ───────────────────────────────────── */
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/30;
+  }
+  .glass-dark {
+    @apply bg-secondary/70 backdrop-blur-md border border-white/10;
+  }
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-xl border border-white/40 shadow-xl shadow-secondary/5;
+  }
+
+  /* ── Text effects ────────────────────────────────────── */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-rose-500;
+  }
+  .outline-text {
+    -webkit-text-stroke: 1px currentColor;
+    color: transparent;
+  }
+}
+
+@layer components {
+  /* ── Button system ───────────────────────────────────── */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-8 py-4 bg-primary text-white
+           font-bold rounded-full shadow-lg shadow-primary/25
+           hover:bg-red-700 hover:shadow-xl hover:shadow-primary/30 hover:scale-[1.02]
+           transition-all duration-200 cursor-pointer;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-8 py-4 bg-white text-secondary
+           font-bold rounded-full border border-border
+           hover:border-secondary/25 hover:bg-surface hover:shadow-sm
+           transition-all duration-200 cursor-pointer;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 text-primary font-bold
+           hover:gap-3 transition-all duration-200 cursor-pointer;
+  }
+  .btn-dark {
+    @apply inline-flex items-center gap-2 px-8 py-4 bg-white text-primary
+           font-bold rounded-full shadow-lg
+           hover:bg-secondary hover:text-white hover:shadow-xl
+           transition-all duration-200 cursor-pointer;
+  }
+
+  /* ── Card system ─────────────────────────────────────── */
+  .card {
+    @apply bg-white rounded-2xl border border-border shadow-sm
+           hover:shadow-md hover:-translate-y-0.5
+           transition-all duration-300;
+  }
+  .card-dark {
+    @apply bg-secondary rounded-2xl border border-white/10 shadow-lg;
+  }
+
+  /* ── Form inputs ─────────────────────────────────────── */
+  .form-input {
+    @apply w-full px-4 py-3 rounded-xl border border-border bg-white
+           text-secondary placeholder:text-muted/60
+           focus:border-primary focus:ring-2 focus:ring-primary/10
+           outline-none transition-all duration-200;
+  }
+
+  /* ── Section divider ─────────────────────────────────── */
+  .section-divider {
+    @apply border-t border-border/60;
+  }
+}
+
+/* ── 3D flip card helpers ────────────────────────────── */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}

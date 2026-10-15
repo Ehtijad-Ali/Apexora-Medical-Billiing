@@ -5,7 +5,7 @@ import TrainingSuccess from "../components/TrainingSuccess";
 import Reveal from "../components/Reveal";
 import PageHeader from "../components/PageHeader";
 import EnrollmentModal from "../components/EnrollmentModal";
-import React, { useState } from "react";
+import { useState } from "react";
 
 export default function Training() {
   useSEO({

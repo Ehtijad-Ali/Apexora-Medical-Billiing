@@ -2,7 +2,7 @@ import { motion, AnimatePresence } from "motion/react";
 import { useState } from "react";
 import {
   Plus, Minus, ShieldCheck, Zap, TrendingUp, DollarSign,
-  Users, Award, Clock,
+  Users, Award,
 } from "lucide-react";
 
 const items = [

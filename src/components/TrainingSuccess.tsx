@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { GraduationCap, Star, TrendingUp, Clock, ArrowRight } from "lucide-react";
+import { GraduationCap, Star, Clock, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const successStats = [

@@ -1,5 +1,4 @@
-import { useState } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 import { 
   Stethoscope, 
@@ -19,8 +18,7 @@ import {
   Microscope,
   Scissors,
   Thermometer,
-  Plus,
-  Minus
+  Plus
 } from "lucide-react";
 
 const specialties = [

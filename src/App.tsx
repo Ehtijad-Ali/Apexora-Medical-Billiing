@@ -8,7 +8,7 @@ import Reveal from "./components/Reveal";
 import Preloader from "./components/Preloader";
 import SmoothScroll from "./components/SmoothScroll";
 import { Routes, Route, useLocation } from "react-router-dom";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 
 // Pages

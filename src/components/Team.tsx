@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Linkedin, Mail, Award, Briefcase, GraduationCap, ArrowUpRight } from "lucide-react";
+import { Linkedin, Mail, ArrowUpRight } from "lucide-react";
 
 export const teamMembers = [
   {

@@ -26,7 +26,7 @@ Apexora is a premium, high-performance web application designed for a modern med
 
 | Technology | Purpose |
 | :--- | :--- |
-| **React 18** | UI Library |
+| **React 19** | UI Library |
 | **TypeScript** | Type Safety & Scalability |
 | **Vite** | Lightning-fast Build Tool |
 | **Tailwind CSS** | Utility-first Styling |
@@ -80,6 +80,14 @@ Generate a production-ready build:
    ```bash
    npm run build
    ```
+
+### Deploy to Hostinger
+The site is fully static (forms open Google Forms), so any Hostinger shared hosting plan works.
+1. Run `npm run build`.
+2. Upload the **contents** of `dist/` (including the hidden `.htaccess`) into `public_html`.
+3. In hPanel, enable the free SSL certificate, then turn on **Force HTTPS**.
+
+`public/.htaccess` makes page refreshes on routes like `/about` work instead of returning 404.
 
 ---
 

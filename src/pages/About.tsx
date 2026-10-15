@@ -5,7 +5,7 @@ import Reveal from "../components/Reveal";
 import PageHeader from "../components/PageHeader";
 import RecruitmentAdvantages from "../components/RecruitmentAdvantages";
 import EmpowerSection from "../components/EmpowerSection";
-import React, { useState } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { X, Linkedin, Mail, Award, Briefcase, GraduationCap } from "lucide-react";
 
